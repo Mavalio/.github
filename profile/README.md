@@ -1,22 +1,26 @@
 # Mavalio
 
-Privacy-first software, self-hosted business tools, and AI-powered applications — built in Germany.
+**Open-source, privacy-first software** — self-hosted business tools, local-first AI workflows, and cross-platform apps built in Germany.
+
+We believe useful software should be transparent, self-hostable, resource-efficient, and respectful of user data.
 
 ---
 
-### Focus Areas
+### What We Build
 
-- **Self-Hosted & Privacy-First Software** — GDPR-compliant web applications, CRM & productivity tooling
-- **AI & Automation** — Local-first AI integrations, structured workflows, and developer automation
-- **Cross-Platform Apps** — Web & mobile applications built with Go, Python, TypeScript, and Flutter
+- **Self-Hosted & GDPR-First Software** — Business & productivity tools designed to run cleanly on your own infrastructure
+- **Local-First AI & Automation** — Practical AI integrations and agentic workflows without cloud lock-in
+- **Modern Cross-Platform Apps** — Fast, maintainable stacks in Go, Python, TypeScript, React, and Flutter
 
-### Featured Open-Source Project
+### Open-Source Projects
 
 | Project | Stack | Description |
 |---|---|---|
 | **[openlocalcrm](https://github.com/Mavalio/openlocalcrm)** | Go · React · PostgreSQL | Self-hosted, GDPR-first single-tenant CRM with workflows and optional local AI copilot |
 
-### Contact
+### Contributing & Contact
+
+Contributions, bug reports, and ideas are welcome — see our [Contributing Guidelines](https://github.com/Mavalio/.github/blob/main/CONTRIBUTING.md) and [Security Policy](https://github.com/Mavalio/.github/blob/main/SECURITY.md).
 
 - **Email:** [info@mavalio.de](mailto:info@mavalio.de)
 - **GitHub:** [@Mavalio](https://github.com/Mavalio)
